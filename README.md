@@ -1,11 +1,9 @@
 # Illustrative UK Energy Bill Dashboard
 
-This folder now contains both:
+This folder contains both:
 
 - a lightweight Python preview app
 - a GitHub Pages-ready static site in `docs/`
-
-The static site is the preferred version for client sharing.
 
 The app uses fake data and includes:
 
